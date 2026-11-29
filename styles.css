@@ -191,3 +191,40 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* Steps: folded + unfolded screenshots */
+.steps { display: grid; gap: 22px; }
+.step {
+  display: grid; grid-template-columns: 0.9fr 2.1fr; gap: 26px; align-items: center;
+  background: var(--cream); color: var(--choc); border-radius: var(--radius);
+  padding: 24px; border: 1.5px solid color-mix(in srgb, var(--gold) 70%, transparent);
+  box-shadow: var(--shadow);
+}
+.step-text { position: relative; }
+.step-mascot { width: 84px; height: auto; display: block; margin-bottom: 6px; }
+.step-num {
+  display: inline-block; font-size: 12px; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #fff; background: var(--coral); border-radius: 999px; padding: 3px 10px; margin-bottom: 8px;
+}
+.step h3 { font-size: 26px; }
+.step p { margin: 0; }
+/* Equal heights: each figure grows in proportion to its screenshot's width-to-height ratio. */
+.duo-pair { display: flex; gap: 18px; align-items: flex-start; padding: 5px; }
+.shot { margin: 0; min-width: 0; }
+.shot.folded { flex: 0.6875; }
+.shot.unfolded { flex: 1.4219; }
+.shot img {
+  display: block; width: 100%; height: auto; border-radius: 16px;
+  box-shadow: 0 0 0 5px #111, 0 16px 30px -12px rgba(0, 0, 0, 0.6); background: #111;
+}
+.shot figcaption {
+  text-align: center; margin-top: 8px; font-size: 13px; font-weight: 800;
+  letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.7;
+}
+@media (max-width: 820px) {
+  .step { grid-template-columns: 1fr; padding: 18px; gap: 16px; }
+  .step-text { text-align: center; }
+  .step-mascot { margin-inline: auto; width: 72px; }
+  .duo-pair { gap: 8px; }
+  .shot img { box-shadow: 0 0 0 3px #111, 0 10px 20px -10px rgba(0, 0, 0, 0.6); border-radius: 10px; }
+}
