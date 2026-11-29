@@ -228,3 +228,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
   .duo-pair { gap: 8px; }
   .shot img { box-shadow: 0 0 0 3px #111, 0 10px 20px -10px rgba(0, 0, 0, 0.6); border-radius: 10px; }
 }
+
+/* Support page email button */
+.legal .contact-cta { margin-top: 18px; }
+.card a.button { color: var(--vermilion); text-decoration: none; }
