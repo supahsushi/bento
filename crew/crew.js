@@ -45,7 +45,7 @@ const packs = {
     title: "Assorted Bento", kicker: "Approved collection",
     description: "The anything-goes lunchbox, starring the famous octopus hotdog, omurice car, takoyaki trophy and a navy mystery bundle.",
     prefix: "Assorted", folder: "assorted",
-    dishes: ["Lightning ebi fry", "Ramen Wi-Fi cup", "Octopus hotdog telephone", "Tamagoyaki cinema projector", "Four-compartment app bento", "Curry-rice robot assistant", "Ochazuke tea companion", "Tsukune weightlifter", "Umeboshi card purse", "Bento shopping basket", "Hamburger steak teishoku", "Takoyaki trophy", "Omurice bento car", "Tonkatsu shield guardian", "Furoshiki mystery bento bundle"]
+    dishes: ["Lightning ebi fry", "Ramen Wi-Fi cup", "Octopus hotdog telephone", "Tamagoyaki cinema projector", "Four-compartment app bento", "Curry-rice robot assistant", "Ochazuke tea companion", "Tsukune weightlifter", "Umeboshi card purse", "Bento shopping basket", "Hambāgu (Hamburger) Teishoku", "Takoyaki trophy", "Omurice bento car", "Tonkatsu shield guardian", "Furoshiki mystery bento bundle"]
   }
 };
 
