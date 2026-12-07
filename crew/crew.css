@@ -62,6 +62,10 @@
 .category-label::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
 .crew-copy h3 { font-size: 23px; margin-bottom: 7px; }
 .crew-copy p { margin: 0; color: #694137; font-size: 15px; line-height: 1.48; }
+.crew-copy .japanese-name {
+  margin: -2px 0 10px; color: var(--accent); font-size: 17px; font-weight: 800;
+  letter-spacing: .02em;
+}
 
 .crew-explainer { padding: 0 0 72px; }
 .explainer-card {
