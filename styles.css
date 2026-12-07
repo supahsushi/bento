@@ -77,6 +77,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
   box-shadow: var(--shadow);
 }
 .button.dark { background: var(--cream); color: var(--lacquer); border-color: var(--gold); }
+.crew-link {
+  display: inline-flex; align-items: center; padding: 8px 4px; color: var(--cream);
+  font-weight: 850; text-decoration-color: var(--gold); text-decoration-thickness: 2px;
+}
+.crew-link:hover { color: var(--gold); }
 .note { font-size: 14px; opacity: 0.75; }
 
 .phone {
