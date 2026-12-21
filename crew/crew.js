@@ -25,28 +25,28 @@ const packs = {
     japanese: ["うなぎの握り", "いかの握り", "たこの握り", "さばの握り", "カリフォルニアロール", "おにぎり", "きゅうり巻き", "えびの握り", "まぐろの握り", "レインボーロール", "サーモンロール", "花見だんご", "ほたての握り", "いなり寿司", "レインボーロール"]
   },
   chicken: {
-    title: "Chicken Bento", kicker: "Approved collection",
+    title: "Chicken Bento", kicker: "Pick one to keep free",
     description: "A warm, hearty crew of grilled, crispy and cozy chicken dishes. Each one has a different silhouette for quick category spotting.",
     prefix: "Chicken", folder: "chicken",
-    dishes: ["Omelet-wrapped chicken power buddy", "Chicken Wi-Fi rice bowl", "Tsukune telephone cup", "Teriyaki theater box", "Chicken app bento", "Oyakodon idea bowl", "Chicken soup wellness cup", "Chicken weightlifter", "Katsu card wallet", "Croquette shopping basket", "Chicken curry plate", "Victory chicken wings", "Yakitori commuter", "Chicken rice shield", "Mystery karaage bento"],
-    japanese: ["鶏肉のオムレツ包み", "鶏そぼろ丼", "つくねカップ", "照り焼き弁当", "鶏肉弁当", "親子丼", "鶏だしスープ", "力持ちチキン", "カツのカード入れ", "コロッケかご", "チキンカレー", "手羽先", "焼き鳥", "鶏そぼろの盾", "からあげ弁当"]
+    dishes: ["Omelet-wrapped chicken power buddy", "Chicken gyoza Wi-Fi buddy", "Tsukune telephone cup", "Karaage theater bucket", "Chicken katsu app burger", "Oyakodon idea bowl", "Grilled chicken salad cup", "Chicken weightlifter", "Katsu card wallet", "Croquette shopping basket", "Chicken curry plate", "Victory chicken wings", "Teriyaki chicken wrap car", "Chicken rice shield", "Mystery karaage bento"],
+    japanese: ["鶏肉のオムレツ包み", "鶏餃子", "つくねカップ", "からあげバケツ", "チキンカツバーガー", "親子丼", "グリルチキンサラダ", "力持ちチキン", "カツのカード入れ", "コロッケかご", "チキンカレー", "手羽先", "照り焼きチキンラップ", "鶏そぼろの盾", "からあげ弁当"]
   },
   fish: {
-    title: "Fish Bento", kicker: "Approved collection",
+    title: "Fish Bento", kicker: "Pick one to keep free",
     description: "A bright seaside assortment with salmon, mackerel, cod, tuna and more, all packed into category-sized adventures.",
     prefix: "Fish", folder: "fish",
     dishes: ["Lightning grilled salmon", "Mackerel Wi-Fi miso cup", "Kamaboko telephone", "Mackerel streaming box", "Taiyaki app tile", "Black cod productivity bowl", "Steamed cod with green tea", "Tuna steak weightlifter", "Tuna tataki card wallet", "Fish market basket", "Yellowtail restaurant platter", "Fish croquette trophy", "Salmon bento car", "Cod fish-cake shield", "Mystery fish bento"],
     japanese: ["焼き鮭", "さばの味噌汁", "かまぼこ電話", "さばの配信ボックス", "たい焼き", "銀だら丼", "蒸しだらと緑茶", "まぐろステーキ", "まぐろのたたき", "魚市場のかご", "ぶりの定食", "魚のコロッケ", "鮭弁当カー", "たらのかまぼこ盾", "おまかせ魚弁当"]
   },
   vegetarian: {
-    title: "Vegetarian Bento", kicker: "Approved collection",
+    title: "Vegetarian Bento", kicker: "Pick one to keep free",
     description: "Colorful vegetables, tofu, mochi and tea-time treats make this garden crew cozy, expressive and easy to recognize.",
     prefix: "Vegetarian", folder: "vegetarian",
     dishes: ["Roasted Japanese sweet potato", "Miso soup Wi-Fi cup", "Strawberry mochi telephone", "Edamame theater snack box", "Pumpkin korokke app tray", "Tofu soboro idea bowl", "Silken tofu tea companion", "Grilled eggplant weightlifter", "Beet croquette card wallet", "Vegetable market basket", "Vegetable curry bowl", "Lotus-root tempura trophy", "Teriyaki tofu bento car", "Vegetable onigiri guardian", "Dango tea-time companion"],
     japanese: ["焼きいも", "味噌汁", "いちご大福", "枝豆のおやつ箱", "かぼちゃコロッケ", "豆腐そぼろ丼", "絹ごし豆腐とお茶", "焼きなす", "ビーツコロッケ", "野菜市場のかご", "野菜カレー", "れんこんの天ぷら", "照り焼き豆腐弁当", "野菜おにぎり", "だんごとお茶"]
   },
   assorted: {
-    title: "Assorted Bento", kicker: "Approved collection",
+    title: "Assorted Bento", kicker: "Pick one to keep free",
     description: "The anything-goes lunchbox, starring the famous octopus hotdog, omurice car, takoyaki trophy and a navy mystery bundle.",
     prefix: "Assorted", folder: "assorted",
     dishes: ["Lightning ebi fry", "Ramen Wi-Fi cup", "Octopus hotdog telephone", "Tamagoyaki cinema projector", "Four-compartment app bento", "Curry-rice robot assistant", "Ochazuke tea companion", "Tsukune weightlifter", "Umeboshi card purse", "Bento shopping basket", "Hambāgu (Hamburger) Teishoku", "Takoyaki trophy", "Omurice bento car", "Tonkatsu shield guardian", "Furoshiki mystery bento bundle"],
@@ -78,7 +78,7 @@ function showPack(packID) {
     article.style.setProperty("--accent", accents[packID][index]);
     const imageName = `${pack.prefix}${suffixes[index]}.webp`;
     article.innerHTML = `
-      <div class="mascot-stage"><img src="assets/${pack.folder}/${imageName}" alt="${pack.dishes[index]} mascot for ${label}" width="360" height="360" loading="lazy"></div>
+      <div class="mascot-stage"><img src="assets/${pack.folder}/${imageName}?v=2" alt="${pack.dishes[index]} mascot for ${label}" width="360" height="360" loading="lazy"></div>
       <div class="crew-copy">
         <span class="category-label">${label}</span>
         <h3>${pack.dishes[index]}</h3>
