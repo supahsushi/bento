@@ -237,3 +237,15 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
 /* Support page email button */
 .legal .contact-cta { margin-top: 18px; }
 .card a.button { color: var(--vermilion); text-decoration: none; }
+
+/* Home Screen widget */
+.widget-step { grid-template-columns: 1.1fr 1.3fr; }
+.widget-list { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.widget-list li::marker { color: var(--coral); }
+.widget-list a { color: var(--vermilion); }
+.widget-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 5px; }
+@media (max-width: 820px) {
+  .widget-step { grid-template-columns: 1fr; }
+  .widget-list { text-align: left; }
+  .widget-pair { gap: 12px; }
+}
