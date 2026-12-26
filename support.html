@@ -3,58 +3,122 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support — Bento Bill Organizer</title>
+  <title>Bento Help Tea House | Bento Bill Organizer</title>
+  <meta name="description" content="Pull up a seat at Bento's help tea house. Get help with Premium, your widget, reminders, iCloud sync, and more.">
   <meta name="theme-color" content="#19171d">
   <meta name="color-scheme" content="dark">
   <link rel="icon" href="images/app-icon.png">
   <link rel="stylesheet" href="styles.css?v=6">
   <link rel="stylesheet" href="night.css?v=yozakura-1">
+  <link rel="stylesheet" href="support.css?v=tea-house-1">
 </head>
-<body>
+<body class="tea-house">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><img src="images/logo.png" alt="">Bento Bill Organizer</a>
-      <nav class="nav" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#premium">Premium</a><a href="index.html#faq">FAQ</a><a href="support.html" aria-current="page">Support</a></nav>
+      <nav class="nav" aria-label="Main"><a href="index.html#features">Features</a><a href="crew/">Bento Crew</a><a href="index.html#premium">Premium</a><a href="index.html#faq">FAQ</a><a href="support.html" aria-current="page">Support</a></nav>
     </div>
   </header>
-  <main class="wrap">
-    <div class="page-head"><h1>Support</h1></div>
-    <p class="effective">Need a hand with Bento? Here's how to get help.</p>
-    <div class="legal">
-      <section class="card">
-        <h2>Feedback &amp; ideas</h2>
-        <p>Have feedback on my apps, or an idea you’d love to see in Bento? I’d really like to hear it. Tap the button to email me. If something isn’t working, include your iPhone model, iOS version and Bento version (Settings › About).</p>
-        <p class="contact-cta"><a class="button" href="mailto:bentulj4@gmail.com?subject=Bento%20feedback">Email me</a></p>
-      </section>
-      <section class="card">
-        <h2>Restore Bento Premium</h2>
-        <p>Open Bento, go to Settings, and tap Restore Purchases while signed in with the Apple Account you bought Premium with.</p>
-      </section>
-      <section class="card">
-        <h2>Cancel or change a subscription</h2>
-        <p>Subscriptions are managed by Apple. Go to Settings › Apple Account › Subscriptions on your iPhone, or tap Manage Subscription in Bento's Settings. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-      </section>
-      <section class="card">
-        <h2>Reminders aren't showing up</h2>
-        <p>Check that notifications are allowed for Bento in your iPhone's Settings › Notifications, that a Focus mode isn't hiding them, and that reminders are turned on in Bento's Settings. Reminders are a Premium feature.</p>
-      </section>
-      <section class="card">
-        <h2>Add the Home Screen widget</h2>
-        <p>Touch and hold the Bento Bills icon and pick a size. Small is free, and medium and large come with Premium. If the widget looks out of date, open Bento once to refresh it. To hide prices, turn off Show amounts in Bento's Settings.</p>
-      </section>
-      <section class="card">
-        <h2>Back up or move your bills</h2>
-        <p>Your bills live on your iPhone, and they're included in your regular iCloud or computer backup. To keep two devices matched, turn on Sync with iCloud in Settings on each one, then close Bento and open it again. With Premium you can also export them as a CSV file from Settings › Your data.</p>
-      </section>
-      <section class="card">
-        <h2>Privacy</h2>
-        <p>Bento doesn't collect any data. Read the full <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
-      </section>
-    </div>
+  <main>
+    <section class="tea-hero" aria-labelledby="tea-title">
+      <div class="tea-hero-scene">
+        <img src="images/bento-tea-help.webp" fetchpriority="high" alt="A smiling salmon nigiri welcomes you with a little cup of green tea in a lantern-lit cherry blossom tea house.">
+      </div>
+      <div class="tea-hero-copy">
+        <p class="tea-eyebrow"><span lang="ja">お茶処</span> · BENTO HELP TEA HOUSE</p>
+        <h1 id="tea-title">A cup of tea.<br><em>A little help.</em></h1>
+        <p>Need a hand with Bento? Pull up a seat. Whether it's a question, an idea, or something not quite right, I'm here to help.</p>
+        <div class="tea-actions">
+          <a class="picnic-button" href="mailto:bentulj4@gmail.com?subject=Bento%20feedback">Send me a note <span aria-hidden="true">✉</span></a>
+          <a class="tea-menu-link" href="#help-menu">Browse the help menu <span aria-hidden="true">↓</span></a>
+        </div>
+        <span class="tea-whisper">Made for iPhone Duo &amp; regular iPhone</span>
+      </div>
+      <span class="tea-scene-label" aria-hidden="true">ようこそ · YOUR SEAT IS READY</span>
+    </section>
+    <section class="tea-menu" id="help-menu" aria-labelledby="help-menu-title">
+      <div class="tea-menu-wrap">
+        <div class="tea-menu-intro">
+          <p class="tea-eyebrow">六つの質問 · SIX LITTLE QUESTIONS</p>
+          <h2 id="help-menu-title">What's on the<br>help menu?</h2>
+          <p>Pick a dish to find your answer. No need to rush, take it one little step at a time.</p>
+          <div class="tea-noren" aria-hidden="true"><span>お</span><span>茶</span><span>処</span><span class="tea-flower">✿</span></div>
+          <p class="tea-side-note"><span lang="ja">ひと息ついて</span><br>Take a little breather.</p>
+        </div>
+        <div class="tea-menu-list">
+          <details class="tea-order" open>
+            <summary>
+              <span class="tea-number" aria-hidden="true">01</span>
+              <span class="tea-dish"><img src="crew/assets/sushi/BentoCategoryCreditCard.webp" alt="" width="80" height="80"></span>
+              <span class="tea-topic"><small>PREMIUM</small><strong>Restore Bento Premium</strong></span>
+              <span class="tea-plus" aria-hidden="true"></span>
+            </summary>
+            <p class="tea-answer">Open Bento, go to <b>Settings</b>, and tap <b>Restore Purchases</b> while signed in with the Apple Account you bought Premium with.</p>
+          </details>
+          <details class="tea-order">
+            <summary>
+              <span class="tea-number" aria-hidden="true">02</span>
+              <span class="tea-dish"><img src="images/mascot-subscriptions.png" alt="" width="80" height="80"></span>
+              <span class="tea-topic"><small>SUBSCRIPTIONS</small><strong>Cancel or change a subscription</strong></span>
+              <span class="tea-plus" aria-hidden="true"></span>
+            </summary>
+            <p class="tea-answer">Subscriptions are managed by Apple. Go to <b>Settings › Apple Account › Subscriptions</b> on your iPhone, or tap <b>Manage Subscription</b> in Bento's Settings. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+          </details>
+          <details class="tea-order">
+            <summary>
+              <span class="tea-number" aria-hidden="true">03</span>
+              <span class="tea-dish"><img src="images/mascot-duesoon.png" alt="" width="80" height="80"></span>
+              <span class="tea-topic"><small>NOTIFICATIONS</small><strong>Reminders aren't showing up</strong></span>
+              <span class="tea-plus" aria-hidden="true"></span>
+            </summary>
+            <p class="tea-answer">Check that notifications are allowed for Bento in your iPhone's <b>Settings › Notifications</b>, that a Focus mode isn't hiding them, and that reminders are turned on in Bento's Settings. Reminders are a Premium feature.</p>
+          </details>
+          <details class="tea-order">
+            <summary>
+              <span class="tea-number" aria-hidden="true">04</span>
+              <span class="tea-dish"><img src="crew/assets/sushi/BentoCategoryApps.webp" alt="" width="80" height="80"></span>
+              <span class="tea-topic"><small>WIDGET</small><strong>Add the Home Screen widget</strong></span>
+              <span class="tea-plus" aria-hidden="true"></span>
+            </summary>
+            <p class="tea-answer">Touch and hold the <b>Bento Bills</b> icon and pick a size. Small is free, and medium and large come with Premium. If the widget looks out of date, open Bento once to refresh it. To hide prices, turn off <b>Show amounts</b> in Bento's Settings.</p>
+          </details>
+          <details class="tea-order">
+            <summary>
+              <span class="tea-number" aria-hidden="true">05</span>
+              <span class="tea-dish"><img src="crew/assets/sushi/BentoCategoryInternet.webp" alt="" width="80" height="80"></span>
+              <span class="tea-topic"><small>ICLOUD &amp; YOUR DATA</small><strong>Back up or move your bills</strong></span>
+              <span class="tea-plus" aria-hidden="true"></span>
+            </summary>
+            <p class="tea-answer">Your bills live on your iPhone, and they're included in your regular iCloud or computer backup. To keep two devices matched, turn on <b>Sync with iCloud</b> in Settings on each one, then close Bento and open it again. With Premium you can also export them as a CSV file from <b>Settings › Your data</b>.</p>
+          </details>
+          <details class="tea-order">
+            <summary>
+              <span class="tea-number" aria-hidden="true">06</span>
+              <span class="tea-dish"><img src="crew/assets/sushi/BentoCategorySecurityPrivacy.webp" alt="" width="80" height="80"></span>
+              <span class="tea-topic"><small>YOUR PRIVACY</small><strong>Where does my data go?</strong></span>
+              <span class="tea-plus" aria-hidden="true"></span>
+            </summary>
+            <p class="tea-answer">Bento doesn't collect any data. Read the full <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+          </details>
+          <span class="tea-menu-end" aria-hidden="true">· · · ✿ · · ·</span>
+        </div>
+      </div>
+    </section>
+    <section class="tea-note" aria-labelledby="tea-note-title">
+      <div class="tea-note-inner">
+        <img class="tea-note-mascot" src="images/mascot-header.png" alt="" width="112" height="112">
+        <div>
+          <p class="tea-eyebrow">お便り · A NOTE TO THE DEVELOPER</p>
+          <h2 id="tea-note-title">Let's talk over tea.</h2>
+          <p>Have feedback or an idea you'd love to see in Bento? I'd really like to hear it. If something isn't working, include your iPhone model, iOS version, and Bento version (Settings › About).</p>
+          <a class="picnic-button" href="mailto:bentulj4@gmail.com?subject=Bento%20feedback">Email me <span aria-hidden="true">✉</span></a>
+        </div>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Bento Bill Organizer</span>
+      <div class="tea-footer-text"><span>© 2026 Bento Bill Organizer</span><small>Packed with care, under the cherry blossoms.</small></div>
       <nav aria-label="Footer"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a></nav>
     </div>
   </footer>
