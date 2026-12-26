@@ -8,13 +8,14 @@
   <meta name="theme-color" content="#6b0503">
   <link rel="icon" href="images/app-icon.png">
   <link rel="apple-touch-icon" href="images/app-icon.png">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=sakura-preview">
 </head>
-<body>
+<body class="bento-picnic">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><img src="images/logo.png" alt="">Bento Bill Organizer</a>
-      <nav class="nav" aria-label="Main">
+      <button class="bento-nav-toggle" type="button" aria-expanded="false" aria-controls="bento-nav"><span>Menu</span><i></i></button>
+      <nav class="nav" id="bento-nav" aria-label="Main">
         <a href="#features">Features</a>
         <a href="#widget">Widget</a>
         <a href="crew/">Bento Crew</a>
@@ -26,28 +27,143 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="wrap">
-        <div>
-          <span class="eyebrow">For iPhone and iPhone Duo</span>
-          <h1>Your bills, packed like a bento.</h1>
-          <svg class="brush" viewBox="0 0 190 12" aria-hidden="true"><path d="M2 10 Q 95 -2 188 4" fill="none" stroke="#f65542" stroke-width="4" stroke-linecap="round"/></svg>
-          <p class="lede">Bento Bill Organizer tucks every bill, subscription and due date into a cozy lacquer box, with a little sushi friend for each one.</p>
-          <div class="cta-row">
-            <a class="button dark" href="https://apps.apple.com/us/app/bento-bill-organizer/id6840506531">Download on the App Store</a>
-            <a class="crew-link" href="crew/">Meet the Bento Crew →</a>
-            <span class="note">Free for up to 3 bills. Version 1.3 is out now.</span>
-          </div>
+    <section class="hero picnic-hero" id="top" aria-labelledby="picnic-headline">
+      <div class="picnic-art">
+        <img class="picnic-closed" src="images/sakura-bento-closed.webp" width="1672" height="941" alt="An elegant closed red lacquer bento box on a linen picnic cloth under cherry blossoms, with a cup of green tea." fetchpriority="high">
+        <img class="picnic-open" src="images/sakura-bento-open.webp" width="1672" height="941" alt="The opened red lacquer box reveals four little food friends in ivory compartments." aria-hidden="true">
+        <button class="lid-hotspot" type="button" aria-label="Open the bento box" aria-pressed="false"></button>
+      </div>
+      <div class="picnic-copy">
+        <span class="picnic-kicker" lang="ja">お弁当 · 春のお花見</span>
+        <p class="picnic-overline">DESIGNED FOR IPHONE DUO</p>
+        <h1 id="picnic-headline">Your bills,<br>beautifully <em>packed.</em></h1>
+        <p class="picnic-lede">A little order. A little peace. Open your Bento and discover a gentler way to organize bills, subscriptions and due dates.</p>
+        <div class="picnic-actions">
+          <button class="picnic-button open-bento" type="button" aria-pressed="false">Open the bento<span aria-hidden="true"> ✿</span></button>
+          <a class="picnic-button outline" href="https://apps.apple.com/us/app/bento-bill-organizer/id6840506531">Download on the App Store</a>
         </div>
-        <div class="phone duo">
-          <img src="images/screen-home.png" width="619" height="900" alt="Bento's home screen: a red lacquer bento box with four compartments for Due Soon, This Month, Paid and Subscriptions, each with a sushi mascot.">
+        <div class="picnic-meta"><span>Free for up to 3 bills</span><span>Also for regular iPhone</span></div>
+        <p class="open-result" aria-live="polite" hidden>Itadakimasu! Your bento is open. <a href="#features">Explore the four compartments</a></p>
+      </div>
+      <div class="picnic-caption"><span lang="ja">桜の下で</span> · A MOMENT OF CALM</div>
+    </section>
+
+    <section class="bento-interior section" id="features">
+      <div class="wrap">
+        <p class="section-kicker">OPEN YOUR LUNCHBOX · お弁当</p>
+        <h2 class="section-title">Everything in its compartment.</h2>
+        <p class="section-sub">Designed for iPhone Duo from the start. Fold for a compact view; unfold for your whole bento. Choose a compartment to see the real app.</p>
+        <div class="bento-explorer">
+          <div class="bento-tray">
+            <button class="tray-overview tray-control" type="button" aria-pressed="true" data-bento-view="home" aria-controls="bento-panel-home"><img src="images/mascot-header.png" alt=""><span><b>Home bento</b><small>All four at a glance</small></span></button>
+            <div class="tray-compartments" role="group" aria-label="Explore the bento compartments">
+              <button class="tray-compartment tray-control overdue" type="button" aria-pressed="false" data-bento-view="due" aria-controls="bento-panel-due"><b>Due Soon</b><img src="images/mascot-duesoon.png" alt=""><small>Keep ahead of due dates</small></button>
+              <button class="tray-compartment tray-control month" type="button" aria-pressed="false" data-bento-view="month" aria-controls="bento-panel-month"><b>This Month</b><img src="images/mascot-thismonth.png" alt=""><small>Know what's ahead</small></button>
+              <button class="tray-compartment tray-control paid" type="button" aria-pressed="false" data-bento-view="paid" aria-controls="bento-panel-paid"><b>Paid</b><img src="images/mascot-paid.png" alt=""><small>Celebrate little wins</small></button>
+              <button class="tray-compartment tray-control subscriptions" type="button" aria-pressed="false" data-bento-view="subs" aria-controls="bento-panel-subs"><b>Subscriptions</b><img src="images/mascot-subscriptions.png" alt=""><small>See recurring expenses</small></button>
+            </div>
+            <p class="tray-note">Pick a compartment to see inside.</p>
+          </div>
+          <div class="steps bento-panels" aria-label="Actual iPhone Duo app screenshots">
+          <article class="step bento-panel" id="bento-panel-home" data-bento-panel="home">
+            <div class="step-text">
+              <img class="step-mascot" src="images/mascot-header.png" alt="">
+              <span class="step-num">Duo overview</span>
+              <h3>Home</h3>
+              <p>The whole bento at a glance: what’s due soon, this month’s total, what’s paid, and your subscriptions. Unfold for a Coming Up list and your progress for the month.</p>
+            </div>
+            <div class="duo-pair">
+              <figure class="shot folded">
+                <img src="images/duo/home-folded.jpg" width="440" height="640" loading="lazy" alt="Home on iPhone Duo, folded">
+                <figcaption>Folded</figcaption>
+              </figure>
+              <figure class="shot unfolded">
+                <img src="images/duo/home-unfolded.jpg" width="910" height="640" loading="lazy" alt="Home on iPhone Duo, unfolded">
+                <figcaption>Unfolded</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="step bento-panel" id="bento-panel-due" data-bento-panel="due">
+            <div class="step-text">
+              <img class="step-mascot" src="images/mascot-duesoon.png" alt="">
+              <span class="step-num">Compartment 01</span>
+              <h3>Due Soon</h3>
+              <p>See which bills are coming up next and how much you’ll need, with the most urgent one highlighted.</p>
+            </div>
+            <div class="duo-pair">
+              <figure class="shot folded">
+                <img src="images/duo/duesoon-folded.jpg" width="440" height="640" loading="lazy" alt="Due Soon on iPhone Duo, folded">
+                <figcaption>Folded</figcaption>
+              </figure>
+              <figure class="shot unfolded">
+                <img src="images/duo/duesoon-unfolded.jpg" width="910" height="640" loading="lazy" alt="Due Soon on iPhone Duo, unfolded">
+                <figcaption>Unfolded</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="step bento-panel" id="bento-panel-month" data-bento-panel="month">
+            <div class="step-text">
+              <img class="step-mascot" src="images/mascot-thismonth.png" alt="">
+              <span class="step-num">Compartment 02</span>
+              <h3>This Month</h3>
+              <p>Every bill due this month in one tidy lunchbox list. Tap a bill to mark it paid.</p>
+            </div>
+            <div class="duo-pair">
+              <figure class="shot folded">
+                <img src="images/duo/thismonth-folded.jpg" width="440" height="640" loading="lazy" alt="This Month on iPhone Duo, folded">
+                <figcaption>Folded</figcaption>
+              </figure>
+              <figure class="shot unfolded">
+                <img src="images/duo/thismonth-unfolded.jpg" width="910" height="640" loading="lazy" alt="This Month on iPhone Duo, unfolded">
+                <figcaption>Unfolded</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="step bento-panel" id="bento-panel-paid" data-bento-panel="paid">
+            <div class="step-text">
+              <img class="step-mascot" src="images/mascot-paid.png" alt="">
+              <span class="step-num">Compartment 03</span>
+              <h3>Paid</h3>
+              <p>Mark a bill paid and watch your Paid Bento fill up, with tea and senbei to celebrate.</p>
+            </div>
+            <div class="duo-pair">
+              <figure class="shot folded">
+                <img src="images/duo/paid-folded.jpg" width="440" height="640" loading="lazy" alt="Paid on iPhone Duo, folded">
+                <figcaption>Folded</figcaption>
+              </figure>
+              <figure class="shot unfolded">
+                <img src="images/duo/paid-unfolded.jpg" width="910" height="640" loading="lazy" alt="Paid on iPhone Duo, unfolded">
+                <figcaption>Unfolded</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="step bento-panel" id="bento-panel-subs" data-bento-panel="subs">
+            <div class="step-text">
+              <img class="step-mascot" src="images/mascot-subscriptions.png" alt="">
+              <span class="step-num">Compartment 04</span>
+              <h3>Subscriptions</h3>
+              <p>Keep streaming, apps and memberships in plain sight, with the monthly total on top.</p>
+            </div>
+            <div class="duo-pair">
+              <figure class="shot folded">
+                <img src="images/duo/subs-folded.jpg" width="440" height="640" loading="lazy" alt="Subscriptions on iPhone Duo, folded">
+                <figcaption>Folded</figcaption>
+              </figure>
+              <figure class="shot unfolded">
+                <img src="images/duo/subs-unfolded.jpg" width="910" height="640" loading="lazy" alt="Subscriptions on iPhone Duo, unfolded">
+                <figcaption>Unfolded</figcaption>
+              </figure>
+            </div>
+          </article>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="widget">
       <div class="wrap">
-        <h2 class="section-title">Right on your Home Screen</h2>
+        <p class="section-kicker">A TINY BENTO ON THE GO</p>
+        <h2 class="section-title">Right on your Home Screen.</h2>
         <p class="section-sub">See what’s due without opening Bento.</p>
         <article class="step widget-step">
           <div class="step-text">
@@ -76,108 +192,26 @@
       </div>
     </section>
 
-    <section class="lacquer" id="features">
+    <section class="section picnic-crew" id="crew">
       <div class="wrap">
-        <h2 class="section-title">Everything in its compartment</h2>
-        <p class="section-sub">Fits your iPhone. On iPhone Duo, every screen works folded and unfolded.</p>
-        <div class="steps">
-          <article class="step">
-            <div class="step-text">
-              <img class="step-mascot" src="images/mascot-header.png" alt="">
-              <span class="step-num">Step 1</span>
-              <h3>Home</h3>
-              <p>The whole bento at a glance: what’s due soon, this month’s total, what’s paid, and your subscriptions. Unfold for a Coming Up list and your progress for the month.</p>
-            </div>
-            <div class="duo-pair">
-              <figure class="shot folded">
-                <img src="images/duo/home-folded.jpg" width="440" height="640" loading="lazy" alt="Home on iPhone Duo, folded">
-                <figcaption>Folded</figcaption>
-              </figure>
-              <figure class="shot unfolded">
-                <img src="images/duo/home-unfolded.jpg" width="910" height="640" loading="lazy" alt="Home on iPhone Duo, unfolded">
-                <figcaption>Unfolded</figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="step">
-            <div class="step-text">
-              <img class="step-mascot" src="images/mascot-duesoon.png" alt="">
-              <span class="step-num">Step 2</span>
-              <h3>Due Soon</h3>
-              <p>See which bills are coming up next and how much you’ll need, with the most urgent one highlighted.</p>
-            </div>
-            <div class="duo-pair">
-              <figure class="shot folded">
-                <img src="images/duo/duesoon-folded.jpg" width="440" height="640" loading="lazy" alt="Due Soon on iPhone Duo, folded">
-                <figcaption>Folded</figcaption>
-              </figure>
-              <figure class="shot unfolded">
-                <img src="images/duo/duesoon-unfolded.jpg" width="910" height="640" loading="lazy" alt="Due Soon on iPhone Duo, unfolded">
-                <figcaption>Unfolded</figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="step">
-            <div class="step-text">
-              <img class="step-mascot" src="images/mascot-thismonth.png" alt="">
-              <span class="step-num">Step 3</span>
-              <h3>This Month</h3>
-              <p>Every bill due this month in one tidy lunchbox list. Tap a bill to mark it paid.</p>
-            </div>
-            <div class="duo-pair">
-              <figure class="shot folded">
-                <img src="images/duo/thismonth-folded.jpg" width="440" height="640" loading="lazy" alt="This Month on iPhone Duo, folded">
-                <figcaption>Folded</figcaption>
-              </figure>
-              <figure class="shot unfolded">
-                <img src="images/duo/thismonth-unfolded.jpg" width="910" height="640" loading="lazy" alt="This Month on iPhone Duo, unfolded">
-                <figcaption>Unfolded</figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="step">
-            <div class="step-text">
-              <img class="step-mascot" src="images/mascot-paid.png" alt="">
-              <span class="step-num">Step 4</span>
-              <h3>Paid</h3>
-              <p>Mark a bill paid and watch your Paid Bento fill up, with tea and senbei to celebrate.</p>
-            </div>
-            <div class="duo-pair">
-              <figure class="shot folded">
-                <img src="images/duo/paid-folded.jpg" width="440" height="640" loading="lazy" alt="Paid on iPhone Duo, folded">
-                <figcaption>Folded</figcaption>
-              </figure>
-              <figure class="shot unfolded">
-                <img src="images/duo/paid-unfolded.jpg" width="910" height="640" loading="lazy" alt="Paid on iPhone Duo, unfolded">
-                <figcaption>Unfolded</figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="step">
-            <div class="step-text">
-              <img class="step-mascot" src="images/mascot-subscriptions.png" alt="">
-              <span class="step-num">Step 5</span>
-              <h3>Subscriptions</h3>
-              <p>Keep streaming, apps and memberships in plain sight, with the monthly total on top.</p>
-            </div>
-            <div class="duo-pair">
-              <figure class="shot folded">
-                <img src="images/duo/subs-folded.jpg" width="440" height="640" loading="lazy" alt="Subscriptions on iPhone Duo, folded">
-                <figcaption>Folded</figcaption>
-              </figure>
-              <figure class="shot unfolded">
-                <img src="images/duo/subs-unfolded.jpg" width="910" height="640" loading="lazy" alt="Subscriptions on iPhone Duo, unfolded">
-                <figcaption>Unfolded</figcaption>
-              </figure>
-            </div>
-          </article>
+        <p class="section-kicker">YOUR LITTLE FOOD FRIENDS · 仲間</p>
+        <h2 class="section-title">Meet the Bento Crew.</h2>
+        <p class="section-sub">Sushi Champloo is always included. Pick one more collection to keep for free, or unlock all five with Bento Premium.</p>
+        <div class="crew-sampler">
+          <div><img src="crew/assets/sushi/BentoCategoryFoodDining.webp" alt="Salmon dining roll mascot"><b>Sushi Champloo</b><small>Always included</small></div>
+          <div><img src="crew/assets/chicken/ChickenFoodDining.webp" alt="Chicken curry mascot"><b>Chicken</b><small>Warm & hearty</small></div>
+          <div><img src="crew/assets/fish/FishFoodDining.webp" alt="Fish platter mascot"><b>Fish</b><small>Fresh & playful</small></div>
+          <div><img src="crew/assets/vegetarian/VegetarianOther.webp" alt="Dango tea-time companion"><b>Vegetarian</b><small>Garden favorites</small></div>
+          <div><img src="crew/assets/assorted/AssortedFoodDining.webp" alt="Hambāgu teishoku mascot"><b>Assorted</b><small>A little of everything</small></div>
         </div>
+        <a class="picnic-button outline crew-full" href="crew/">Meet all the food friends</a>
       </div>
     </section>
 
     <section class="section" id="premium">
       <div class="wrap">
-        <h2 class="section-title">Bento Premium</h2>
+        <p class="section-kicker">CHOOSE YOUR BENTO</p>
+        <h2 class="section-title">Bento Premium.</h2>
         <p class="section-sub">Bento is free for up to 3 bills. Premium unlocks the whole box.</p>
 
         <div class="plans">
@@ -224,7 +258,8 @@
 
     <section class="lacquer" id="faq">
       <div class="wrap">
-        <h2 class="section-title">Questions</h2>
+        <p class="section-kicker">A FEW LITTLE DETAILS</p>
+        <h2 class="section-title">Questions?</h2>
         <div class="faq">
           <details class="card"><summary>Where are my bills stored?</summary><p>On your iPhone. If you turn on iCloud sync in Settings, they're also saved in your own private iCloud so your devices stay matched. Bento has no accounts, no ads, no analytics and no tracking, and the developer can't see your bills. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
           <details class="card"><summary>What is the Due Soon window?</summary><p>It's how far ahead Bento looks when it decides a bill is "due soon." The free plan uses 7 days. With Premium you can pick 3 days for just the urgent ones, or 14 days for a two-week heads-up, in Settings › Home bento.</p></details>
@@ -240,7 +275,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Bento Bill Organizer</span>
+      <div class="footer-brand"><img src="images/logo.png" alt=""><span>© 2026 Bento Bill Organizer<br><i>Packed with care, under the cherry blossoms.</i></span></div>
       <nav aria-label="Footer">
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Use</a>
@@ -248,5 +283,6 @@
       </nav>
     </div>
   </footer>
+  <script src="picnic.js"></script>
 </body>
 </html>
