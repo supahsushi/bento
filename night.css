@@ -1,0 +1,148 @@
+/* Yozakura — the gentle night picnic.
+   Dark by default, including the crew gallery and legal/support pages.
+   Artwork and real app screenshots are preserved, with a subdued display treatment. */
+:root {
+  color-scheme: dark;
+  --night:#19171d;
+  --night-deep:#151319;
+  --night-panel:#28232b;
+  --night-raised:#322831;
+  --night-ink:#e3d3c7;
+  --night-muted:#c4b3b8;
+  --night-pink:#e2a3ab;
+  --night-gold:#c6a47a;
+  --night-line:#644b50;
+  --lacquer:#241c24;
+  --lacquer-mid:#34232c;
+  --cream:var(--night-ink);
+  --rice:var(--night);
+  --choc:var(--night-ink);
+  --coral:var(--night-pink);
+  --vermilion:var(--night-pink);
+  --gold:var(--night-gold);
+  --matcha:#a9c6a0;
+}
+html, body { background:var(--night); color:var(--night-ink); }
+body { accent-color:var(--night-pink); }
+::selection {background:#78515b;color:#f4dfd4;}
+a {color:var(--night-pink);}
+a:focus-visible, button:focus-visible {outline-color:var(--night-gold);}
+.site-header, .bento-picnic .site-header, .crew-page .site-header {
+  background:#1c171ff5; color:var(--night-ink); border-color:#64464c;
+}
+.brand, .bento-picnic .brand, .nav a, .bento-picnic .nav a {color:var(--night-ink);}
+.nav a:hover, .bento-picnic .nav a:hover, .nav a[aria-current="page"] {color:var(--night-pink);}
+.brand img, .footer-brand img {filter:brightness(.88);}
+.bento-nav-toggle {color:var(--night-ink);background:#442932;border-color:#90676b;}
+.bento-picnic .site-header .nav.is-open {background:#29222c;border-color:var(--night-line);box-shadow:0 15px 25px #0f0c13a6;}
+
+/* A dusky photographic wash accentuates the lacquer and petals without glare. */
+.bento-picnic {background:var(--night);color:var(--night-ink);}
+.bento-picnic .hero.picnic-hero {background:#201820;color:var(--night-ink);}
+.picnic-art {background:#19151d;}
+.picnic-art img {filter:brightness(.58) saturate(.78) contrast(.96);}
+.bento-picnic .hero.picnic-hero::before {
+  background:
+    linear-gradient(90deg, rgba(23,19,27,.97) 0%,rgba(26,21,30,.91) 22%,rgba(29,22,31,.72) 38%,rgba(35,26,35,.24) 64%,rgba(34,24,35,.09) 100%),
+    linear-gradient(0deg,rgba(24,19,26,.55),transparent 30%),
+    linear-gradient(180deg,rgba(40,28,51,.18),transparent 48%);
+}
+.picnic-kicker {color:var(--night-pink);}
+.picnic-overline {color:var(--night-gold);}
+.bento-picnic .picnic-copy h1 {color:#e9d5c7;}
+.picnic-copy h1 em {color:#e0a0a4;}
+.picnic-lede, .picnic-meta, .open-result {color:#d3bfc0;}
+.open-result a {color:#ebadb6;}
+.picnic-button, .button {
+  background:linear-gradient(180deg,#7b3c47,#5a2c37);color:#f1d7cf;border:1px solid #a27572;
+  box-shadow:0 3px 0 #351c29,0 8px 18px #0f0c13a0;
+}
+.picnic-button:hover, .button:hover {background:#884957;color:#f1d7cf;}
+.picnic-button.outline, .button.dark {
+  color:var(--night-ink);background:#27212be8;border-color:#89656a;box-shadow:0 3px 0 #16121a;
+}
+.picnic-button.outline:hover {background:#402d3a;}
+.picnic-caption {background:#251b25e8;color:#c8a8a0;border-color:#7e5f66;}
+.lid-hotspot:focus-visible {outline-color:var(--night-gold);}
+
+/* Lacquer compartments and muted, low-luminance surfaces. */
+.bento-picnic .section-title,.bento-picnic #faq .section-title {color:var(--night-ink);}
+.bento-picnic .section-kicker {color:var(--night-pink);}
+.bento-picnic .section-sub {color:var(--night-muted);}
+.bento-interior {background:radial-gradient(ellipse at 50% 0%,#32242f 0%,#1e1a21 52%,#19171d 100%);}
+.bento-tray {background:linear-gradient(145deg,#6d303b,#431a29 57%,#2d1821);border-color:#ad8062;
+ box-shadow:inset 0 0 0 6px #482330,inset 0 0 0 7px #8f6261,0 11px 0 #1c101a,0 25px 32px #0e0b13b0;}
+.tray-overview, .tray-compartment {color:var(--night-ink);background:linear-gradient(#392e37,#29232b);border-color:#795659;
+ box-shadow:inset 0 2px 5px #17121c88,0 3px 0 #23151f;}
+.tray-overview small, .tray-compartment small {color:#c9b8b7;}
+.tray-compartment {--tray-accent:#75404a;}
+.tray-compartment.month {--tray-accent:#3a526e;}
+.tray-compartment.paid {--tray-accent:#456046;}
+.tray-compartment.subscriptions {--tray-accent:#76542c;}
+.tray-compartment b {color:#f0ded4;}
+.tray-control img {filter:brightness(.83) saturate(.90) drop-shadow(0 4px 5px #100b16b0);}
+.tray-control[aria-pressed="true"] {border-color:#cea278;outline-color:#cca6a0;box-shadow:inset 0 0 18px #b4776729,0 3px 0 #1e111b;}
+.tray-note {color:#dcbda9;}
+.bento-picnic .bento-panel,.bento-picnic .widget-step,.bento-picnic .faq .card,.card,.step,.compartment {
+  color:var(--night-ink);background:var(--night-panel);border-color:var(--night-line);
+  box-shadow:0 4px 0 #16121a,0 14px 28px #0e0b133f;
+}
+.bento-picnic .bento-panel .step-num,.bento-picnic .widget-step .step-num,.step-num,.eyebrow {background:#4c303c;color:#edb6bb;border:1px solid #75505b;}
+.bento-picnic .bento-panel h3,.bento-picnic .widget-step h3 {color:var(--night-ink);}
+.bento-picnic .bento-panel p {color:var(--night-muted);}
+.bento-picnic .step-mascot {filter:brightness(.83) saturate(.92);}
+.bento-picnic .shot img {filter:brightness(.72) saturate(.89);box-shadow:0 0 0 4px #151218,0 8px 17px #0d0b12bb;}
+.bento-picnic .shot figcaption {color:#c5b0b5;}
+.bento-picnic #widget {background:#221d26;}
+.bento-picnic .widget-list li::marker, .bento-picnic .widget-list a, .bento-picnic .faq a,
+.card a,.card a.button,.widget-list a,.compare a,.compartment a {color:var(--night-pink);}
+.picnic-crew {background:#19171d;}
+.crew-sampler {background:linear-gradient(145deg,#4b2d3a,#2d1e29);border-color:#936a65;box-shadow:0 7px 0 #1a111a,0 15px 30px #100d15aa;}
+.crew-sampler div {color:var(--night-ink);background:#332933;border-color:#75535b;}
+.crew-sampler small {color:var(--night-muted);}
+.crew-sampler img {filter:brightness(.84) saturate(.9) drop-shadow(0 5px 7px #100d1690);}
+.bento-picnic #premium {background:#201b23;}
+.bento-picnic .plans .plan,.plan {color:var(--night-ink);background:#2b242d;border-color:var(--night-line);box-shadow:0 4px 0 #151218;}
+.bento-picnic .plan.best,.plan.best {background:#362731;border-color:#a36d72;}
+.bento-picnic .plan .price {color:#e7b3af;}
+.bento-picnic .badge,.badge {background:#74414b;color:#f2dcd3;}
+.bento-picnic .compare,.compare {color:var(--night-ink);background:#28232b;border-color:var(--night-line);}
+.bento-picnic .compare th,.compare th {background:#38303a;color:var(--night-ink);}
+.compare th,.compare td {border-bottom-color:#4f424d;}
+.bento-picnic .fine,.bento-picnic .fine a {color:var(--night-muted);}
+.bento-picnic .fine a {text-decoration-color:var(--night-pink);}
+.bento-picnic #faq {background:#211c24;border-color:#503d48;}
+.faq summary::after {color:var(--night-pink);}
+.bento-picnic .site-footer,.site-footer {background:#161319;color:var(--night-muted);border-top:1px solid #60444e;}
+.bento-picnic .footer-brand i,.site-footer a {color:#d6aeb4;}
+/* The 75-dish crew catalog uses the same dark surface and softer lighting. */
+.crew-page {background:var(--night);color:var(--night-ink);}
+.crew-hero {background:radial-gradient(circle at 50% -20%,#53303e 0%,#271d29 58%,#1a161e 100%);border-bottom:1px solid #78505d;}
+.crew-hero .star-note {color:#dabe94;}
+.crew-blossom {filter:brightness(.58) saturate(.75);}
+.crew-brush path {stroke:#bd8391;}
+.pack-tab,.pack-intro {background:#2d2630;color:var(--night-ink);border-color:#624650;box-shadow:0 3px 0 #18131c;}
+.pack-tab.active {background:#63404c;color:var(--night-ink);border-color:#c6a47a;}
+.pack-tab:hover {border-color:#b17e89;}
+.pack-kicker {color:var(--night-pink);}
+.pack-count {background:#483541;color:var(--night-ink);}
+.crew-card {background:#2c252d;border-color:color-mix(in srgb,var(--accent) 33%,#674f5b);
+ box-shadow:0 5px 0 #17131b,0 15px 28px #0f0c1450;}
+.crew-card::before {background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 65%,#7a5864),#674651);}
+.mascot-stage {background:radial-gradient(circle at 50% 74%,color-mix(in srgb,var(--accent) 20%,#30242e),transparent 66%);}
+.mascot-stage img {filter:brightness(.83) saturate(.88) drop-shadow(0 11px 8px #100b16b0);}
+.crew-copy p {color:var(--night-muted);}
+.category-label,.crew-copy .japanese-name {color:color-mix(in srgb,var(--accent) 38%,#f0c7ca);}
+.category-label::before {background:color-mix(in srgb,var(--accent) 48%,#e0b6bc);}
+.explainer-card {background:linear-gradient(145deg,#4b2d3a,#2b222d);color:var(--night-ink);border:1px solid #936a65;box-shadow:0 16px 34px #0f0c16a0;}
+.explainer-card img {filter:brightness(.83) saturate(.9);}
+.explainer-card .pack-kicker {color:var(--night-pink);}
+@media(max-width:740px){
+ .bento-picnic .hero.picnic-hero {background:#211b26;}
+ .picnic-art::after {content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#24203519 35%,#211b2670 100%);}
+ .bento-picnic .picnic-copy {background:linear-gradient(#211b26,#261f2a);}
+}
+/* Keep tiny comparison marks and support calls to action clear at low brightness. */
+.card a.button {color:#f1d7cf;}
+.compare .no {color:#aa959f;opacity:1;}
+.bento-picnic .fine {opacity:1;}
