@@ -19,6 +19,7 @@
       <button class="bento-nav-toggle" type="button" aria-expanded="false" aria-controls="bento-nav"><span>Menu</span><i></i></button>
       <nav class="nav" id="bento-nav" aria-label="Main">
         <a href="#features">Features</a>
+        <a href="#new">What’s New</a>
         <a href="#widget">Widget</a>
         <a href="crew/">Bento Crew</a>
         <a href="#premium">Premium</a>
@@ -44,7 +45,7 @@
           <button class="picnic-button open-bento" type="button" aria-pressed="false">Open the bento<span aria-hidden="true"> ✿</span></button>
           <a class="picnic-button outline" href="https://apps.apple.com/us/app/bento-bill-organizer/id6840506531">Download on the App Store</a>
         </div>
-        <div class="picnic-meta"><span>Free for up to 3 bills</span><span>Also for regular iPhone</span></div>
+        <div class="picnic-meta"><span>Version 1.4 is out now</span><span>Free for up to 3 bills</span><span>Also for regular iPhone</span></div>
         <p class="open-result" aria-live="polite" hidden>Itadakimasu! Your bento is open. <a href="#features">Explore the four compartments</a></p>
       </div>
       <div class="picnic-caption"><span lang="ja">桜の下で</span> · A MOMENT OF CALM</div>
@@ -162,6 +163,37 @@
       </div>
     </section>
 
+    <section class="section" id="new">
+      <div class="wrap">
+        <p class="section-kicker">FRESH IN THE BOX · 新しい</p>
+        <h2 class="section-title">See where every bill goes.</h2>
+        <p class="section-sub">New bills say hello on Home, and paid ones stay on the calendar.</p>
+        <article class="step widget-step">
+          <div class="step-text">
+            <img class="step-mascot" src="images/mascot-thismonth.png" alt="">
+            <span class="step-num">New in version 1.4</span>
+            <h3>Just Added and bill history</h3>
+            <ul class="widget-list">
+              <li><strong>Just Added</strong> shows a new bill on Home for a week, with its due date and the charges after that. On iPhone Duo, unfold to see it.</li>
+              <li><strong>Is it a subscription?</strong> Turn that on right there, so it goes in the right compartment.</li>
+              <li><strong>Look back</strong> at paid bills in the Bill Calendar, with a total for each month. The calendar comes with Premium.</li>
+              <li><strong>Auto-pay bills</strong> stay unpaid through their due day, then Bento marks them paid at midnight.</li>
+            </ul>
+          </div>
+          <div class="widget-pair">
+            <figure class="shot">
+              <img src="images/just-added.jpg" width="660" height="1434" loading="lazy" alt="Bento’s Home on iPhone with a Just Added card under the bento box. It shows a new monthly bill due January 30, then February 28 and March 30, with the Subscription switch on.">
+              <figcaption>Just Added</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="images/calendar-paid.jpg" width="660" height="1434" loading="lazy" alt="The Bill Calendar showing November 2026 with 7 bills paid. Three bills due November 18 are marked Paid.">
+              <figcaption>Bill Calendar</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="section" id="widget">
       <div class="wrap">
         <p class="section-kicker">A TINY BENTO ON THE GO</p>
@@ -170,7 +202,7 @@
         <article class="step widget-step">
           <div class="step-text">
             <img class="step-mascot" src="images/mascot-duesoon.png" alt="">
-            <span class="step-num">New in version 1.3</span>
+            <span class="step-num">Home Screen widget</span>
             <h3>The Bento widget</h3>
             <ul class="widget-list">
               <li><strong>Small</strong> is free. It shows your next bill and your progress for the month.</li>
@@ -244,10 +276,11 @@
           <tbody>
             <tr><td>Bills</td><td>Up to 3</td><td class="yes">Unlimited</td></tr>
             <tr><td>Home bento, lunchbox lists, Paid Bento</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Just Added on Home</td><td class="yes">✓</td><td class="yes">✓</td></tr>
             <tr><td>Food collections</td><td>Sushi Champloo + 1 you choose</td><td class="yes">All 5</td></tr>
             <tr><td>Home Screen widget</td><td>Small</td><td class="yes">Small, medium and large</td></tr>
             <tr><td>Bill reminders</td><td class="no">—</td><td class="yes">✓</td></tr>
-            <tr><td>Bill Calendar</td><td class="no">—</td><td class="yes">✓</td></tr>
+            <tr><td>Bill Calendar with paid history</td><td class="no">—</td><td class="yes">✓</td></tr>
             <tr><td>Export to CSV</td><td class="no">—</td><td class="yes">✓</td></tr>
             <tr><td>Choose your currency</td><td class="no">—</td><td class="yes">✓</td></tr>
             <tr><td>Due Soon window</td><td>7 days</td><td class="yes">3, 7 or 14 days</td></tr>
@@ -265,6 +298,8 @@
         <div class="faq">
           <details class="card"><summary>Where are my bills stored?</summary><p>On your iPhone. If you turn on iCloud sync in Settings, they're also saved in your own private iCloud so your devices stay matched. Bento has no accounts, no ads, no analytics and no tracking, and the developer can't see your bills. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
           <details class="card"><summary>What is the Due Soon window?</summary><p>It's how far ahead Bento looks when it decides a bill is "due soon." The free plan uses 7 days. With Premium you can pick 3 days for just the urgent ones, or 14 days for a two-week heads-up, in Settings › Home bento.</p></details>
+          <details class="card"><summary>I added a bill. Where did it go?</summary><p>Look for Just Added on Home. On a regular iPhone it's below the bento, and on iPhone Duo it shows when you unfold. It stays for a week, or until you close it. If the bill is a subscription, turn on Subscription there so it also shows in the Subscriptions compartment.</p></details>
+          <details class="card"><summary>When does an auto-pay bill turn paid?</summary><p>At midnight, after its due day ends. If Bento is closed, it catches up the next time you open it. You can also mark the bill paid yourself before then. Bento goes by the date and can't see your bank, so check that the payment really went through.</p></details>
           <details class="card"><summary>How do I add the widget?</summary><p>Touch and hold the Bento Bills icon on your Home Screen, then pick a size. If you don't see the sizes, touch and hold an empty spot, tap Edit, then Add Widget, and search for Bento. To hide your prices, turn off Show amounts in Bento's Settings.</p></details>
           <details class="card"><summary>What happens to my bills if I stop Premium?</summary><p>They stay. Your bills are always yours. Going over the free limit only stops new bills from being added.</p></details>
           <details class="card"><summary>Does Bento pay my bills?</summary><p>No. Bento is an organizer: it never connects to your bank or moves money. It reminds you, and you pay the company that bills you.</p></details>
